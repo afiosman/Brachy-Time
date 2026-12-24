@@ -1,6 +1,7 @@
 """Brachy-Time Streamlit research application."""
 
 import base64
+import logging
 import sys
 from pathlib import Path
 
@@ -12,12 +13,18 @@ import streamlit as st
 # ============================================================
 
 PROJECT_DIRECTORY = Path(__file__).resolve().parent
+
 LOGO_PATH = PROJECT_DIRECTORY / "assets" / "logo.png"
 LOGO_AVAILABLE = LOGO_PATH.is_file()
 
 sys.path.insert(
     0,
     str(PROJECT_DIRECTORY / "src"),
+)
+
+from brachytime.model_store import (
+    ModelStoreError,
+    prepare_streamlit_models,
 )
 
 from brachytime.sidebar import render_sidebar
@@ -277,6 +284,27 @@ st.markdown(
 st.warning(
     "**NOT FOR CLINICAL USE — Research prototype**"
 )
+
+
+# ============================================================
+# MODEL PREPARATION
+# ============================================================
+
+try:
+    prepare_streamlit_models()
+
+except ModelStoreError as exc:
+
+    logging.getLogger(__name__).error(
+        "Model preparation failed: %s", exc
+    )
+
+    st.error(
+        "Prediction models are temporarily unavailable. "
+        "Please contact technical support."
+    )
+
+    st.stop()
 
 
 # ============================================================
