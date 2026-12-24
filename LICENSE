@@ -1,0 +1,29 @@
+Brachy-Time — Interim rights notice
+Version 0.1.0 (development release)
+
+Copyright (c) 2026 [Copyright owner(s) to be confirmed by the authorized rights holder(s)].
+All rights reserved by the applicable copyright owner(s).
+
+This interim notice is not an affirmative open-source or research-use license.
+Copyright ownership and authorization to grant a license are pending
+confirmation. No additional permission to copy, modify, distribute,
+sublicense, commercialize or externally host the software, documentation,
+model artifacts or other protected materials is granted by this notice.
+Rights and permissions otherwise provided by applicable law or a separate
+written authorization are unaffected.
+
+The software is a research prototype intended for methodological exploration
+using hypothetical inputs only. It is NOT FOR CLINICAL USE. External validation
+is pending and no clinical decision threshold has been established. The
+software and its outputs must not be relied upon for patient-specific clinical
+decisions, treatment scheduling or recommendations.
+
+The original research data and model artifacts are separately subject to
+applicable authorization and data-use requirements. Availability of a hosted
+application or access to a private repository does not itself grant permission
+to distribute those materials. Third-party components retain their own
+applicable licensing terms. Institutional names and marks are not licensed by
+this notice; affiliation does not constitute endorsement.
+
+The appropriate copyright owner(s) and any approved licensing terms must be
+confirmed before external distribution of the software or model artifacts.

@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+.venv-models/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# PyCharm
+.idea/
+
+# Research data and model artifacts
+data/
+datasets/
+outputs/
+models/
+*.joblib
+*.pkl
+*.xlsx
+*.csv
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
