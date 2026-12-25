@@ -16,13 +16,6 @@ Software version: 0.1.0 (development release)
 
 [Launch Brachy-Time](https://brachy-time.streamlit.app/)
 
-Application access is separate from source-code access.
-
-Use hypothetical inputs only. Do not enter identifiable
-patient information.
-
-**Research use only — NOT FOR CLINICAL USE.**
-
 ## Overview
 
 Brachy-Time provides an interactive Streamlit interface for research exploration of a binary prediction outcome:
