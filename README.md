@@ -12,6 +12,17 @@ Software version: 0.1.0 (development release)
 
 > **Research use only — NOT FOR CLINICAL USE.** External validation is pending. No clinical decision threshold has been established. Use hypothetical inputs only; do not enter identifiable patient information. This application is not a clinical decision support tool and does not estimate an exact treatment duration.
 
+## Application Access
+
+[Launch Brachy-Time](https://brachy-time.streamlit.app/)
+
+Application access is separate from source-code access.
+
+Use hypothetical inputs only. Do not enter identifiable
+patient information.
+
+**Research use only — NOT FOR CLINICAL USE.**
+
 ## Overview
 
 Brachy-Time provides an interactive Streamlit interface for research exploration of a binary prediction outcome:
